@@ -3,12 +3,12 @@
 **Smart clipboard history & instant offline AI text actions.**  
 Press `Ctrl + Shift + V` to search everything you've copied, strip formatting, extract emails/JSON, or rewrite text using a built-in local micro-LLM.
 
-[![Release](https://shields.io)](https://github.com)
+[![Release](https://shields.io)](https://github.com/elsyegvirre/ClipBrain/releases/)
 
 ### 📥 Direct Downloads (Windows)
 
-[![Download MSI Installer](https://shields.io)](https://github.com)
-[![Download PS1 Script](https://shields.io)](https://github.com)
+[![Download MSI Installer](https://shields.io)](https://github.com/elsyegvirre/ClipBrain/releases/download/v1.0.0/ClipBrain-Setup-x64.msi)
+[![Download PS1 Script](https://shields.io)](https://github.com/elsyegvirre/ClipBrain/releases/download/v1.0.0/install.ps1)
 
 ---
 
@@ -36,7 +36,7 @@ Your clipboard holds your most important snippets, yet default OS clipboards for
 irm https://github.com | iex
 ```
 
-Or install via **[ClipBrain-Setup-x64.msi](https://github.com)** above.
+Or install via **[ClipBrain-Setup-x64.msi](https://github.com/elsyegvirre/ClipBrain/releases/download/v1.0.0/ClipBrain-Setup-x64.msi)** above.
 
 ### Default Shortcuts
 - `Ctrl + Shift + V` — Open ClipBrain history & AI menu
